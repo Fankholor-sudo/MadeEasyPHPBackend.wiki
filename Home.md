@@ -20,7 +20,7 @@ comments and a client and make and get many ratings and comments.
 ### The sql queries to create tables...
 
 #### Create mc_user_customer table
-mysql> CREATE TABLE mc_user_customer(user_id INT AUTO_INCREMENT , 
+* mysql> CREATE TABLE mc_user_customer(user_id INT AUTO_INCREMENT , 
 email VARCHAR(200), 
 username VARCHAR(50), profile_pic VARCHAR(250), password VARCHAR(100), 
 city VARCHAR(50), 
